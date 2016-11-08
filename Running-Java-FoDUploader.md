@@ -339,8 +339,6 @@ To run the Java FoDUploader tool:
 
     If the command is properly executed, the command-line displays the successfully uploaded fragments and the **Upload completed successfully** message.
 
-    [![](../../../Resources/Images/bsi_01_thumb_0_48.png)](../../../Resources/Images/bsi_01.png)
-
     <div class="Admonition_Note">**Note**: An improperly implemented command results in an error message that indicates the part of the command that is incorrect.</div>
 
 Usage and Examples
