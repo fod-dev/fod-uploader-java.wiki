@@ -1,4 +1,3 @@
-<?xml version="1.0" encoding="utf-8"?>
 <html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="10" MadCap:lastHeight="2468.667" MadCap:lastWidth="1192">
     <head>
     </head>
