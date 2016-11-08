@@ -1,8 +1,8 @@
 Before running FoDUploader, complete the following tasks:
 
-*   Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). (../../../25_Running_Asmnts/21_Static_Apps/Static_Prep/SP_file_prep_about.htm).
+*   Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). 
 *   Generate a BSI URL. 
-*   Download `FodUpload.jar`.
+*   Download `FodUpload.jar`. 
 
 To run the Java FoDUploader tool:
 
@@ -50,7 +50,7 @@ To run the Java FoDUploader tool:
 
     <tr>
 
-    <td>`-bsiUrl`</td>
+    <td><code>-bsiUrl</code></td>
 
     <td>`-u`</td>
 
@@ -88,7 +88,7 @@ To run the Java FoDUploader tool:
 
     <td>Yes*</td>
 
-    <td>Your APi token and secret key</td>
+    <td>Your API token and secret key</td>
 
     </tr>
 
@@ -142,8 +142,8 @@ To run the Java FoDUploader tool:
 
     *   The proxy host defined with a protocol (such as http)
     *   The account credentials on the proxy server
-    *   The proxy server’s domain name for NTLM authentication.
-    *   The proxy server's host name for NTLM authentication.
+    *   The proxy server’s domain name for NTLM authentication
+    *   The proxy server's host name for NTLM authentication
 
     </td>
 
@@ -185,13 +185,11 @@ To run the Java FoDUploader tool:
 
     <td>
 
-    The s can mode
+    The scan mode
 
-    Scan preference values:
+    Values:
 
-    1= (Default) Standard
-
-    2= Express Scan (lightweight automated scan)
+    1= Standard (default), 2= Express Scan (lightweight automated scan)
 
     <div class="Admonition_Note">
 
@@ -219,11 +217,9 @@ To run the Java FoDUploader tool:
 
     Specifies whether a security expert manually reviews the scan results and remove false positives or if false positives are automatically suppressed and the results are published without human review.
 
-    Audit preference values:
+    Values:
 
-    1= (Default) Manual
-
-    2= Automated
+    1= Manual (default), 2= Automated
 
     <div class="Admonition_Note">
 
@@ -269,11 +265,9 @@ To run the Java FoDUploader tool:
 
     Specifies whether to run a Sonatype scan.
 
-    Sonatype values:
+    Values:
 
-    True = Run Sonatype scan
-
-    False = (Default) Do not run Sonatype scan
+    True = Run Sonatype scan, False = (default) Do not run Sonatype scan
 
     <div class="Admonition_Note">
 
@@ -299,9 +293,7 @@ To run the Java FoDUploader tool:
 
     Values:
 
-    True = remeditation scan
-
-    False = (default) not remediation scan
+    True = Remediation scan, False = Not remediation scan (default)
 
     </td>
 
@@ -371,62 +363,3 @@ TestTen1@testk&pv=25672&payloadType=ANALYSIS_PAYLOAD&astid=58&ts=JAVA/J2EE&ll=1.
 </pre>
 
 </div>
-
-* * *
-
-<table style="border: none; border-collapse: collapse; width: 100%; margin-left: 0; margin-right: auto; margin-top: 0; padding-top: 0"><colgroup><col> <col></colgroup>
-
-<tbody>
-
-<tr>
-
-<td style="border: none; border-collapse: collapse;">
-
-[© <span class="_HPc_Basic_Variables_HP_Copyright_Date_Range">2010- 2016</span> <span class="_HPb_Branding_Variables_HP_Company_Legal_Name">Hewlett Packard Enterprise Development</span>](../../../Resources/MasterPages/_HP_Legal_Notices.htm#1)
-
-</td>
-
-<td style="border: none;">
-
-<div id="Feedback">
-
-[Send documentation feedback to <span class="_HPb_Branding_Variables_HP_Company_Acronym">HPE</span> ](javascript:sendFeedback();)
-
-<div id="hp-feedbackDiv" class="MCTextPopupBody" style="display:none; word-wrap:break-word;">
-
-<div style="position: absolute;top: 2px;right: 2px;text-align: right;">[Close](javascript:closeFeedback();)</div>
-
-We welcome your comments!
-
-To open the configured email client on this computer, <a name="hp-feedbackOpen" id="hp-feedbackOpen">open an email window</a>.
-
-Otherwise, copy the information below to a web mail client, and send this email to <span class="_HPc_Basic_Variables_HP_Product_IE_Team_PDL">hpfortifytechpubs@hpe.com</span>.
-
-* * *
-
-<div id="hp-feedbackBody">  
-Help Topic ID:<span id="hp-feedbackURL"></span>  
-
-Product: <span id="hpe-feedbackSWBU"></span> <span id="hp-feedbackProduct"></span><span id="hp-feedbackAcronym"></span> <span id="hp-feedbackVersion"></span>  
-
-Topic Title:<span id="hp-feedbackTopic"></span>  
-
-Feedback:  
-
-</div>
-
-* * *
-
-</div>
-
-</div>
-
-</td>
-
-</tr>
-
-</tbody>
-
-</table>
-
-[_HP_HTML5_bannerTitle.htm](../../../Resources/MasterPages/_HP_HTML5_bannerTitle.htm)<script>/* <![CDATA[ */ var BrandingVariables = document.getElementById("HPb-Branding-Variables"); if(BrandingVariables.getAttribute('Footer')=="No"){document.getElementById('Copyright').style.display = 'none';} if(BrandingVariables.getAttribute('Feedback')=="No"){document.getElementById('Feedback').style.display = 'none';} /* ]]> */</script>
