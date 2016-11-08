@@ -1,8 +1,8 @@
 Before running FoDUploader, complete the following tasks:
 
-*   Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). For instructions about preparing the files depending the programming language your application is written in), see [Preparing Files for Static Assessment Upload](../../../25_Running_Asmnts/21_Static_Apps/Static_Prep/SP_file_prep_about.htm).
-*   Generate a BSI URL. For more information, see [Generating a Build Server Integration URL](../../../05_Releases/09_BuildServer/BSI_Using.htm).
-*   Download `FodUpload.jar`. For more information, see [Downloading FoDUploader](BSI_Download.htm).
+*   Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). (../../../25_Running_Asmnts/21_Static_Apps/Static_Prep/SP_file_prep_about.htm).
+*   Generate a BSI URL. 
+*   Download `FodUpload.jar`.
 
 To run the Java FoDUploader tool:
 
