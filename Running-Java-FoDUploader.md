@@ -2,7 +2,7 @@
     <head>
     </head>
     <body>
-        <h1 style="mc-locked: unlocked;">Running Java FoDUploader</h1>
+       
         <p>To run the Java FoDUploader tool:</p>
         <ol>
             <li>
