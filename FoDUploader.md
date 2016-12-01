@@ -13,13 +13,13 @@ Two versions of the FoDUploader tool are available:
 
 *   Java application called `FoDUpload.jar`
 
-    Java must be installed on your system. Java 6 is required, but Java 7 is recommended for the best performance.
+    Java must be installed on your system. Java 8 is required.
 
 *   .NET application called `FoDUploader.exe`
 
     .NET 4.5+ must be installed on the system.
 
-<a name="Recommended_FodUpload.jar_usage"></a>Recommended FoDUploader Usage
+Recommended FoDUploader Usage
 
 *   If you are uploading an application from a build server on a non-Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using the Java FoDUploader tool.
 *   If you are uploading an application from a build server on a Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using the .NET FoDUploader tool.
