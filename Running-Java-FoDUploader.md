@@ -82,7 +82,12 @@ To run the Java FoDUploader tool:
                             <td><code>-e</code>
                             </td>
                             <td>Yes</td>
-                            <td>The entitlement ID to use for the assessment</td>
+                            <td>
+                                <p>The entitlement ID to use for the assessment</p>
+                                <div class="Admonition_Note">
+                                    <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">You can view your active entitlements by expanding the <b>Entitlements</b> chart in the Usage Dashboard. </p>
+                                </div>
+                            </td>
                         </tr>
                         <tr>
                             <td><code>-entitlementFrequency</code>
@@ -90,7 +95,11 @@ To run the Java FoDUploader tool:
                             <td><code>-f</code>
                             </td>
                             <td>Yes</td>
-                            <td>The entitlement mode</td>
+                            <td>
+                                <p>The entitlement mode</p>
+                                <p>Values: </p>
+                                <p>1= Single scan, 2= Subscription</p>
+                            </td>
                         </tr>
                         <tr>
                             <td><code>-proxy</code>
