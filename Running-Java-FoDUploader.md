@@ -1,30 +1,35 @@
-Before running FoDUploader, complete the following tasks:
-
-*   Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). 
-*   Generate a BSI URL. 
-*   Download `FodUpload.jar`. 
-
-To run the Java FoDUploader tool:
-
-1.  In a command-line interface, run `FodUpload.jar` along with the appropriate arguments using the following command. You can also insert the command in your build script to integrate with your build server.
-
-    <pre>java -jar FoDUpload.jar</pre>
-
-    `java` is the path of the Java executable.
-
-    *   If `java.exe` is in the directory from which the command is run or if the `java.exe` directory is included in the file system path, .then you can simply reference `java` as the path.
-    *   If the `java.exe` is not in the path, then the full path is required. Example: `C:\Program Files (x86)\Java\jre7\bin\java.exe`
-
-    The `-jar` operator informs `java.exe` that it is working with a JAR file for the rest of the command set.
-
-    `FoDUpload.jar`is the path of the `FoDUpload.jar` tool.
-
-    *   If `FodUpload.jar` is in the directory from which the command is being run, you can simply reference `FoDUpload.jar` as the path
-    *   If `FodUpload.jar` is in a different directory, then the full path is required. Example: `C:\fod_upload\fodupload.jar`
-
-    The following table describes the `FodUpload.jar` arguments.
-
-    <table style="margin-left: auto;margin-right: auto;caption-side: top;width: 100%;">
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="10" MadCap:lastHeight="2947.667" MadCap:lastWidth="2144">
+    <head>
+    </head>
+    <body>
+        <p>Before running FoDUploader, complete the following tasks:</p>
+        <ul>
+            <li>Prepare the files you want to upload to (this typically means using the build script to extract the necessary files from a source code repository). </li>
+            <li>Generate a BSI URL.</li>
+            <li>Download <code>FodUpload.jar</code>.</li>
+        </ul>
+        <p>To run the Java FoDUploader tool:</p>
+        <ol>
+            <li>
+                <p>In a command-line interface, run <code>FodUpload.jar</code> along with the appropriate arguments using the following command. You can also insert the command in your build script to integrate with your build server.</p><pre>java -jar FoDUpload.jar</pre>
+                <p><code>java</code> is the path of the Java executable.</p>
+                <ul>
+                    <li>If  <code>java.exe</code> is in the directory from which the command is run or if the  <code>java.exe</code> directory is included in the file system path, .then you can simply reference <code>java</code> as the path.</li>
+                    <li>
+                        <p>If the <code>java.exe</code> is not in the path, then the full path is required. Example: <code style="font-style: italic;">C:\Program Files (x86)\Java\jre7\bin\java.exe</code></p>
+                    </li>
+                </ul>
+                <p>The <code>-jar</code> operator informs <code>java.exe</code> that it is working with a JAR file for the rest of the command set.</p>
+                <p><code>FoDUpload.jar</code> is the path of the <code>FoDUpload.jar</code> tool.</p>
+                <ul>
+                    <li>If  <code>FodUpload.jar</code> is in the directory from which the command is being run, you can simply reference <code>FoDUpload.jar</code> as the path</li>
+                    <li>
+                        <p> If  <code>FodUpload.jar</code> is in a different directory, then the full path is required. Example: <code style="font-style: italic;">C:\fod_upload\fodupload.jar</code></p>
+                    </li>
+                </ul>
+                <p>The following table describes the <code>FodUpload.jar</code> arguments. Arguments can be specified in any order.</p>
+                <div class="Admonition_Note"><b>Note</b>: Flag arguments are false by default. Include a flag to set it to true—you do not need to specify <code>true</code> or <code>false</code>.</div>
+                <table style="margin-left: auto;margin-right: auto;caption-side: top;width: 100%;">
                     <col />
                     <col />
                     <col />
@@ -34,9 +39,7 @@ To run the Java FoDUploader tool:
                             <th>Argument</th>
                             <th>Short Name</th>
                             <th>Required</th>
-                            <th>
-                                <p>Description</p>
-                            </th>
+                            <th>Description</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -46,26 +49,22 @@ To run the Java FoDUploader tool:
                             <td><code>-u</code>
                             </td>
                             <td>Yes</td>
-                            <td>
-                                <p>BSI URL generated by the portal</p>
-                            </td>
+                            <td>BSI URL generated by the portal. Enclose the URL with quotation marks.</td>
                         </tr>
                         <tr>
                             <td><code>-zipLocation</code>
                             </td>
                             <td><code>-z</code>
                             </td>
-                            <td>Yes*</td>
-                            <td>
-                                <p> The local file system path of the zip file to be uploaded</p>
-                            </td>
+                            <td>Yes</td>
+                            <td> The local file system path of the zip file to be uploaded. Enclose the path with quotation marks to escape special characters.</td>
                         </tr>
                         <tr>
                             <td><code>-apiCredentials</code>
                             </td>
                             <td><code>-ac</code>
                             </td>
-                            <td>Yes*</td>
+                            <td>Yes<sup>1</sup></td>
                             <td>Your API token and secret key</td>
                         </tr>
                         <tr>
@@ -73,33 +72,36 @@ To run the Java FoDUploader tool:
                             </td>
                             <td><code>-uc</code>
                             </td>
-                            <td>Yes</td>
-                            <td>Your portal account credentials</td>
+                            <td>Yes<sup>1</sup></td>
+                            <td>Your portal account credentials. Enclose the username and password separately with quotation marks to escape special characters.</td>
                         </tr>
                         <tr>
-                            <td><code>-entitlementId</code>
+                            <td><code>-entitlementPreference</code>
                             </td>
-                            <td><code>-e</code>
+                            <td><code>-ep</code>
                             </td>
                             <td>Yes</td>
                             <td>
-                                <p>The entitlement ID to use for the assessment</p>
-                                <div class="Admonition_Note">
-                                    <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">You can view your active entitlements by expanding the <b>Entitlements</b> chart in the Usage Dashboard. </p>
-                                </div>
+                                <p>The entitlement preference (accepts an integer or string)</p>
+                                <p>Values:</p>
+                                <p>1/SingleScan, 2/Subscription</p>
                             </td>
                         </tr>
                         <tr>
-                            <td><code>-entitlementFrequency</code>
+                            <td><code>-purchaseEntitlement</code>
                             </td>
-                            <td><code>-f</code>
+                            <td><code>-purchase</code>
                             </td>
-                            <td>Yes</td>
-                            <td>
-                                <p>The entitlement mode</p>
-                                <p>Values: </p>
-                                <p>1= Single scan, 2= Subscription</p>
+                            <td>No<sup>2</sup></td>
+                            <td>Specifies whether to purchase an entitlement if that option is available</td>
+                        </tr>
+                        <tr>
+                            <td><code>-isBundledAssessment</code>
                             </td>
+                            <td><code>-b</code>
+                            </td>
+                            <td>No<sup>2</sup></td>
+                            <td>Specified whether the assessment is a part of a bundled assessment</td>
                         </tr>
                         <tr>
                             <td><code>-proxy</code>
@@ -124,7 +126,7 @@ To run the Java FoDUploader tool:
                             </td>
                             <td>No</td>
                             <td>
-                                <p>(Optional) The  length of time, in minutes between stayalive polling that the uploader for to until the scan completes.   If a user specifies a polling interval, the uploader will stay alive and continue to poll until the scan completes and returns either a success or a fail error. </p>
+                                <p>The  length of time, in minutes between stayalive polling that the uploader for to until the scan completes.   If a user specifies a polling interval, the uploader will stay alive and continue to poll until the scan completes and returns either a success or a fail error. </p>
                                 <p>If the polling interval is not set or set to 0, no polling is done and the upload stops when complete.</p>
                             </td>
                         </tr>
@@ -133,7 +135,7 @@ To run the Java FoDUploader tool:
                                 <p><code>-scanPreferenceId</code>
                                 </p>
                             </td>
-                            <td><code>-x</code>
+                            <td><code>-p</code>
                             </td>
                             <td>
                                 <p>No</p>
@@ -141,9 +143,9 @@ To run the Java FoDUploader tool:
                             <td>
                                 <p>The scan mode</p>
                                 <p>Values: </p>
-                                <p>1= Standard (default), 2= Express Scan (lightweight automated scan) </p>
+                                <p>1= Standard (default), 2= Express  (lightweight automated scan) </p>
                                 <div class="Admonition_Note">
-                                    <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">Create a Help Center ticket to have the feature enabled. False positive challenge  is not   available when Automated audit is selected. </p>
+                                    <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">Create a Help Center ticket to have the feature enabled. False positive challenge  is not   available when Express is selected. </p>
                                 </div>
                             </td>
                         </tr>
@@ -152,7 +154,7 @@ To run the Java FoDUploader tool:
                                 <p><code>-auditPreferenceId</code>
                                 </p>
                             </td>
-                            <td><code>-r</code>
+                            <td><code>-a</code>
                             </td>
                             <td>No</td>
                             <td>
@@ -171,8 +173,7 @@ To run the Java FoDUploader tool:
                             </td>
                             <td>No</td>
                             <td>
-                                <p>Specifies whether to assess third party libraries for vulnerabilities for inclusion in reports, vulnerability count, and risk rating.
-</p>
+                                <p>Specifies whether to assess third party libraries for vulnerabilities for inclusion in reports, vulnerability count, and risk rating</p>
                                 <div class="Admonition_Note">
                                     <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;"> This infers your organization has received consent from all third-party vendors to scan their libraries.</p>
                                 </div>
@@ -184,9 +185,7 @@ To run the Java FoDUploader tool:
                             </td>
                             <td>No</td>
                             <td>
-                                <p>Specifies whether to run a Sonatype scan. </p>
-                                <p>Values:</p>
-                                <p>True = Run Sonatype scan, False = (default) Do not run Sonatype scan</p>
+                                <p>Specifies whether to run a Sonatype scan</p>
                                 <div class="Admonition_Note">
                                     <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">Create a Help Center ticket to have the feature enabled. </p>
                                 </div>
@@ -200,8 +199,6 @@ To run the Java FoDUploader tool:
                             <td>No</td>
                             <td>
                                 <p>Specifies whether the scan is a remediation scan</p>
-                                <p>Values:</p>
-                                <p>True = Remediation scan, False = Not remediation scan (default) </p>
                             </td>
                         </tr>
                         <tr>
@@ -222,39 +219,25 @@ To run the Java FoDUploader tool:
                         </tr>
                     </tbody>
                 </table>
-
-    *Use either API credentials or portal account credentials.
-
-    If the command is properly executed, the command-line displays the successfully uploaded fragments and the **Upload completed successfully** message.
-
-    <div class="Admonition_Note">
-**Note**: An improperly implemented command results in an error message that indicates the part of the command that is incorrect.
-</div>
-
-Usage and Examples
-
-`FodUpload.jar` usage (optional arguments are denoted by curly brackets):
-
-<div class="example"><pre>FodUpload.jar -e &lt;id&gt; -f &lt;1|2&gt; -u &lt;url&gt; -z &lt;path-to-zip-File&gt; -ac &lt;key&gt; &lt;secret&gt; | -uc &lt;username&gt; &lt;password&gt; [-a &lt;1|2&gt;] 
-[-I &lt;minutes&gt;] [-p &lt;1|2&gt;] [-P &lt;proxyUrl&gt; &lt;proxyUsername&gt; &lt;proxyPassword&gt; &lt;ntDomain&gt; &lt;ntWorkstation&gt;] [-s &lt;true|false&gt;] [-h] 
-[-v] [-x &lt;true|false&gt;] [-r &lt;true|false]
-</pre>
-</div>
-
-`FodUpload.jar` examples:
-
-<div class="example">
-<pre>
-C:\Program Files (x86)\Java\jre7\bin\java.exe -jar C:\fod_upload\FodUpload.jar -e 1198 -f 1 -uc john-doe pswd!@#$ -u https://www.hpfod.com/bsi2.aspx?
-tid=507&tc=tenant_name&pv=27199&payloadType=ANALYSIS_PAYLOAD&astid=58&ts=
-.NET&ll=4.0 -z c:\Build\Input\applicationFiles.zip
-</pre>
-</div>
-
-<div class="example">
-<pre>
-java -jar FodUpload.jar -e 1198 -f 1 -uc tenantlogin tenantpassword -z https://www.hpfod.com/bsi2.aspx?tid=507&tc=
-TestTen1@testk&pv=25672&payloadType=ANALYSIS_PAYLOAD&astid=58&ts=JAVA/J2EE&ll=1.4 
+                <p><sup>1</sup> Use either API credentials or portal account credentials.</p>
+                <p><sup>2</sup> If entitlement details are not provided, FoDUploader will choose the entitlement using the information provided when generating the BSI URL.</p>
+                <p>If the command is properly executed, the command-line displays the successfully uploaded fragments and the <b>Upload completed successfully</b> message.</p>
+                <div class="Admonition_Note"><b>Note</b>: An improperly implemented command results in an error message that indicates the part of the command that is incorrect.</div>
+            </li>
+        </ol>
+        <p class="intro_phrase">Usage and Examples</p>
+        <p><code>FodUpload.jar</code> usage (optional arguments are denoted by curly brackets.):</p>
+        <div class="example"><pre xml:space="preserve">FodUpload.jar -ep &lt;1|SingleScan|2|Subscription&gt; -u &lt;url&gt; -z "&lt;path-to-zip-File&gt;" -ac &lt;key&gt; &lt;secret&gt; | -uc &lt;username&gt; &lt;password&gt; [-a &lt;1|2&gt;] [-I &lt;minutes&gt;] [-p &lt;1|2&gt;] [-P &lt;proxyUrl&gt; &lt;proxyUsername&gt; &lt;proxyPassword&gt; &lt;ntDomain&gt; &lt;ntWorkstation&gt;] [-x] [-s] [-r] [-h] [-v]  e]</pre>
+        </div>
+        <p><code>FodUpload.jar</code> examples: </p>
+        <div class="example"><pre xml:space="preserve">C:\Program Files (x86)\Java\jre7\bin\java.exe -jar C:\fod_upload\FodUpload.jar -ep 1 -uc john-doe pswd!@#$ -u "https://api.hpfod.com/bsi2.aspx?
+tid=507&amp;tc=tenant_name&amp;pv=27199&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=
+.NET&amp;ll=4.0" -z c:\Build\Input\applicationFiles.zip</pre>
+        </div>
+        <div class="example"><pre xml:space="preserve">java -jar FodUpload.jar -ep 1 -uc tenantlogin tenantpassword -z "https://api.hpfod.com/bsi2.aspx?tid=507&amp;tc=
+TestTen1@testk&amp;pv=25672&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=JAVA/J2EE&amp;ll=1.4" 
 -P my_payload.zip http://192.168.56.1:808 proxyuser1 proxyuserpassword
 </pre>
-</div>
+        </div>
+    </body>
+</html>
