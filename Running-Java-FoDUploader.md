@@ -1,4 +1,4 @@
-<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="10" MadCap:lastHeight="2947.667" MadCap:lastWidth="2144">
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" MadCap:lastBlockDepth="10" MadCap:lastHeight="2984.667" MadCap:lastWidth="2376">
     <head>
     </head>
     <body>
@@ -141,9 +141,9 @@
                                 <p>No</p>
                             </td>
                             <td>
-                                <p>The scan mode</p>
+                                <p>The scan mode  (accepts an integer or string)</p>
                                 <p>Values: </p>
-                                <p>1= Standard (default), 2= Express  (lightweight automated scan) </p>
+                                <p>1/Standard (default), 2/Express  (lightweight automated scan) </p>
                                 <div class="Admonition_Note">
                                     <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">Create a Help Center ticket to have the feature enabled. False positive challenge  is not   available when Express is selected. </p>
                                 </div>
@@ -160,7 +160,7 @@
                             <td>
                                 <p>Specifies whether a security expert manually reviews the scan results and remove false positives or if false positives are automatically suppressed  and the results are published without human review. </p>
                                 <p>Values: </p>
-                                <p>1= Manual (default), 2= Automated</p>
+                                <p>1/Manual (default), 2/Automated</p>
                                 <div class="Admonition_Note">
                                     <p MadCap:autonum="&lt;b&gt;Note: &lt;/b&gt;">Create a Help Center ticket to have the feature enabled. False positive challenge  is not   available when Automated audit is selected. </p>
                                 </div>
@@ -180,7 +180,8 @@
                             </td>
                         </tr>
                         <tr>
-                            <td><code>-runSonatypeScan</code><![CDATA[  ]]></td>
+                            <td><code>-runSonatypeScan</code>
+                            </td>
                             <td><code>-s</code>
                             </td>
                             <td>No</td>
@@ -227,17 +228,19 @@
         </ol>
         <p class="intro_phrase">Usage and Examples</p>
         <p><code>FodUpload.jar</code> usage (optional arguments are denoted by curly brackets.):</p>
-        <div class="example"><pre xml:space="preserve">FodUpload.jar -ep &lt;1|SingleScan|2|Subscription&gt; -u &lt;url&gt; -z "&lt;path-to-zip-File&gt;" -ac &lt;key&gt; &lt;secret&gt; | -uc &lt;username&gt; &lt;password&gt; [-a &lt;1|2&gt;] [-I &lt;minutes&gt;] [-p &lt;1|2&gt;] [-P &lt;proxyUrl&gt; &lt;proxyUsername&gt; &lt;proxyPassword&gt; &lt;ntDomain&gt; &lt;ntWorkstation&gt;] [-x] [-s] [-r] [-h] [-v]  e]</pre>
-        </div>
-        <p><code>FodUpload.jar</code> examples: </p>
-        <div class="example"><pre xml:space="preserve">C:\Program Files (x86)\Java\jre7\bin\java.exe -jar C:\fod_upload\FodUpload.jar -ep 1 -uc john-doe pswd!@#$ -u "https://api.hpfod.com/bsi2.aspx?
-tid=507&amp;tc=tenant_name&amp;pv=27199&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=
-.NET&amp;ll=4.0" -z c:\Build\Input\applicationFiles.zip</pre>
-        </div>
-        <div class="example"><pre xml:space="preserve">java -jar FodUpload.jar -ep 1 -uc tenantlogin tenantpassword -z "https://api.hpfod.com/bsi2.aspx?tid=507&amp;tc=
-TestTen1@testk&amp;pv=25672&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=JAVA/J2EE&amp;ll=1.4" 
--P my_payload.zip http://192.168.56.1:808 proxyuser1 proxyuserpassword
-</pre>
-        </div>
-    </body>
+        
+```
+FodUpload.jar -ep &lt;1|SingleScan|2|Subscription&gt; -u &lt;url&gt; -z "&lt;path-to-zip-File&gt;" -ac &lt;key&gt; &lt;secret&gt;|-uc &lt;username&gt; &lt;password&gt; [-p &lt;1|Standard|2|Express&gt;] [-a &lt;1|Manual|2|Automated&gt;] [-I &lt;minutes&gt;]  [-P &lt;proxyUrl&gt; &lt;proxyUsername&gt; &lt;proxyPassword&gt; &lt;ntDomain&gt; &lt;ntWorkstation&gt;] [-x] [-s] [-r] [-h] [-v]
+```
+
+<p><code>FodUpload.jar</code> examples: </p>
+
+```
+C:\Program Files (x86)\Java\jre7\bin\java.exe -jar C:\fod_upload\FodUpload.jar -ep 1 -uc john-doe pswd!@#$ -u "https://api.hpfod.com/bsi2.aspx?tid=507&amp;tc=tenant_name&amp;pv=27199&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=.NET&amp;ll=4.0" -z c:\Build\Input\applicationFiles.zip
+```
+
+```
+java -jar FodUpload.jar -ep 1 -uc tenantlogin tenantpassword -u "https://api.hpfod.com/bsi2.aspx?tid=507&amp;tc=TestTen1@testk&amp;pv=25672&amp;payloadType=ANALYSIS_PAYLOAD&amp;astid=58&amp;ts=JAVA/J2EE&amp;ll=1.4" -z my_payload.zip -P http://192.168.56.1:808 proxyuser1 proxyuserpassword
+```
+</body>
 </html>
