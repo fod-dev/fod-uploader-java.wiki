@@ -15,13 +15,13 @@ Two versions of the FoDUploader tool are available:
 
     Java must be installed on your system. Java 8 is required.
 
-*   .NET application called `FoDUploader.exe`
+*   <code>FoDUpload.jar</code> wrapped in a Windows native executable called <code>FoDUpload.win.exe</code>
 
-    .NET 4.5+ must be installed on the system.
+    **Note**: The .NET version of the FoDUploader is no longer supported by  and is marked as obsolete.
 
 Recommended FoDUploader Usage
 
-*   If you are uploading an application from a build server on a non-Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using the Java FoDUploader tool.
-*   If you are uploading an application from a build server on a Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using the .NET FoDUploader tool.
+*   If you are uploading an application from a build server on a non-Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using <code>FoDUpload.jar</code>.
+*   If you are uploading an application from a build server on a Windows operating system, <span class="_HPc_Basic_Variables_HP_Product_Name" data-mc-conditions="White_label.HPVersion">Fortify on Demand</span> recommends using <code>FoDUpload.win.exe</code>.
 
-    <div class="Admonition_Note">**Note**: If you are building a .NET application entirely within the Visual Studio or Eclipse IDEs, alternatively you can use the IDE plugins to upload the application and start a static scan.</div>
+    **Note**: If you are building a .NET application entirely within the Visual Studio or Eclipse IDEs, alternatively you can use the IDE plugins to upload the application and start a static scan.</div>
